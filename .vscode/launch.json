@@ -26,6 +26,19 @@
       "breakAfterReset": true,
       "overrideLaunchCommands": ["source blink_nucleo_l476rg/load-ram.gdb"],
       "overrideRestartCommands": ["source blink_nucleo_l476rg/load-ram.gdb"]
+    },
+    {
+      "name": "Debug test LDR",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/test_LDR/build/blink-ram.elf",
+      "configFiles": ["${workspaceFolder}/test_LDR/openocd.cfg"],
+      "preLaunchTask": "Build blink RAM image",
+      "breakAfterReset": true,
+      "overrideLaunchCommands": ["source test_LDR/load-ram.gdb"],
+      "overrideRestartCommands": ["source test_LDR/load-ram.gdb"]
     }
   ]
 }
