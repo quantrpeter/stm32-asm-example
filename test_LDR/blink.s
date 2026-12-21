@@ -14,6 +14,7 @@
 .thumb_func
 reset_handler:
     ldr r1,=data1
+    ldr r2, [r1]
 
 repeat:
     b    repeat
@@ -22,3 +23,5 @@ repeat:
 fault:
     b    fault
 
+.section .mydata, "aw", %progbits
+.word 0x1122aabb

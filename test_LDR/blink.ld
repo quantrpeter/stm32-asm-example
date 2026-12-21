@@ -9,4 +9,5 @@ SECTIONS
     .vectors : { KEEP(*(.vectors)) }
     .text : { *(.text*) }
     data1 = .;
+    mydata : { *(.mydata) }
 }
