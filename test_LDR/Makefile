@@ -1,4 +1,5 @@
 CROSS_COMPILE ?= arm-none-eabi-
+OPENOCD=openocd_l476.cfg
 
 .PHONY: all debug flash clean
 all: build/blink-ram.elf build/blink-flash.elf
@@ -18,7 +19,7 @@ debug: build/blink-ram.elf
 	$(CROSS_COMPILE)gdb -q -x debug.gdb $<
 
 flash: build/blink-flash.elf
-	openocd -f openocd.cfg -c "gdb_port disabled" -c "program $< verify reset exit"
+	openocd -f $(OPENOCD) -c "gdb_port disabled" -c "program $< verify reset exit"
 
 clean:
 	rm -fr build
