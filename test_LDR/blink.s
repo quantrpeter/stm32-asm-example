@@ -16,7 +16,7 @@ reset_handler:
     ldr r1,=data1
     ldr r2, [r1]
     mov r3, #0x7d
-    str r3, [r1]
+    strb r3, [r1]
 
 repeat:
     b    repeat
