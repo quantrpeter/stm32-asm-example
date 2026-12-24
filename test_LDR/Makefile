@@ -1,6 +1,6 @@
 CROSS_COMPILE ?= arm-none-eabi-
-# OPENOCD=openocd_l476.cfg
-OPENOCD=openocd_blackpill.cfg
+OPENOCD=openocd_l476.cfg
+# OPENOCD=openocd_blackpill.cfg
 
 .PHONY: all debug flash clean
 all: build/blink-ram.elf build/blink-flash.elf

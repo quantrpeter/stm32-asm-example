@@ -34,7 +34,7 @@
       "servertype": "openocd",
       "cwd": "${workspaceFolder}",
       "executable": "${workspaceFolder}/test_LDR/build/blink-ram.elf",
-      "configFiles": ["${workspaceFolder}/test_LDR/openocd_blackpill.cfg"],
+      "configFiles": ["${workspaceFolder}/test_LDR/openocd_l476.cfg"],
       "preLaunchTask": "Build blink RAM image",
       "breakAfterReset": true,
       "overrideLaunchCommands": ["source test_LDR/load-ram.gdb"],

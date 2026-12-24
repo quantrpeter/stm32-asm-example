@@ -14,9 +14,25 @@
 .thumb_func
 reset_handler:
     ldr r1,=data1
-    ldr r2, [r1]
+    ldrh r2, [r1, #1]
     mov r3, #0x7d
     strb r3, [r1]
+
+    @ call func1
+    bl  func1
+
+fillMemory:
+    ldr r1,=data1
+    mov r3, #0
+fillMemory2:
+    strb r3, [r1], #1
+    add r3, r3, #1
+    cmp r3, #0xff
+    bne fillMemory2
+
+func1:
+    add r2,r2,#1
+    bx lr
 
 repeat:
     b    repeat
