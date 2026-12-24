@@ -30,6 +30,10 @@ fillMemory2:
     cmp r3, #0xff
     bne fillMemory2
 
+    mov r3, #0
+testZeroBranch:
+    cbz r3, testZeroBranch
+
 func1:
     add r2,r2,#1
     bx lr
